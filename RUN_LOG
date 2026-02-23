@@ -1,0 +1,15 @@
+# 1:41
+# showing task 3:
+python main.py -t 3 -s 2_examples/Q3_examples/example_2/sentences_small_2.csv -n 2_examples/Q3_examples/example_2/people_small_2.csv -r 1_data/REMOVEWORDS.csv
+
+# 1:51
+# showing task 6:
+python main.py -t 6 -s 2_examples/Q6_examples/example_3/sentences_small_3.csv -n 2_examples/Q6_examples/example_3/people_small_3.csv -r 1_data/REMOVEWORDS.csv --windowsize 5 --threshold 2
+
+# 1:58
+# showing task 8:
+python main.py -t 8 -s 2_examples/Q8_examples/example_1/sentences_small_1.csv -n 2_examples/Q8_examples/example_1/people_small_1.csv -r 1_data/REMOVEWORDS.csv --windowsize 3 --threshold 2 --fixed_length 2 --pairs 2_examples/Q8_examples/example_1/people_connections_1.json
+
+# 2:10
+# showing task 9:
+python main.py -t 9 -s 2_examples/Q9_examples/example_2/sentences_small_2.csv -r 1_data/REMOVEWORDS.csv --threshold 3

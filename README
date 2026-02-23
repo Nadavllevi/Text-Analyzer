@@ -1,0 +1,15 @@
+# Text Analyzer Project  / Nadav Levi
+
+## Extensions:
+
+* Task 8 Extention - For two given persons, this extension determines whether there is a sequence of exactly K persons linking between them, it builds a graph and uses recursive to check if two people are connected within an exact distance.
+
+* Task 9 Extention - Task 9 groups sentences into dicts based on shared words, forming a graph where sentences are nodes and edges exist if two sentences share at least T words. Then, DFS (Depth-First Search) is used to find connected components, ensuring that each group contains sentences that are directly or indirectly linked through shared words.
+
+## Design
+
+I chose to separate each task into a different class. This helps maintain cleaner code and allows for more flexible input handling and output formatting for each task. For example, in Task 2, I can preprocess only the sentence file. Most of the analysis is performed in other classes, which focus solely on text analysis.
+
+In some cases, I chose to represent sentences using indexes instead of storing the full text. This approach reduces memory usage, speeds up processing, simplifies graph operations, and avoids duplicate storage, making analysing large text datasets more efficient.
+
+When searching for words within a string, I used the RegEx package to ensure that only whole words are matched. For example, if a sentence contains the word "cross", it will not mistakenly match "ross". Additionally, defaultdict helped me avoid checking whether a key exists in the dictionary before accessing it.
